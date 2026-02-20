@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=440, user-scalable=no">
+<title>Complaint Details</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<style>
+:root {
+  --primary: #0B2C6B;
+  --background: #F2F4F8;
+  --card: #FFFFFF;
+  --muted: #6B7280;
+  --border: #E5E7EB;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+</style>
+</head>
+
+<body class="bg-neutral-900 min-h-screen flex items-center justify-center">
+
+<!-- Phone Container -->
+<div class="w-full max-w-[440px] min-h-screen bg-[var(--background)] flex flex-col shadow-2xl">
+
+  <!-- Header -->
+  <div class="bg-[var(--primary)] text-white px-5 pt-10 pb-6 rounded-b-[2rem] shadow-lg">
+
+    <div class="flex items-center justify-between mb-6">
+      <button onclick="history.back()" class="text-white text-xl">←</button>
+      <div class="w-8 h-8 rounded-full bg-white/20"></div>
+    </div>
+
+    <h1 class="text-lg font-semibold">Complaint Details</h1>
+    <p class="text-sm text-white/70 mt-1">Complaint ID: #NX-2026-01</p>
+
+  </div>
+
+  <!-- Content -->
+  <div class="flex-1 px-4 pt-6 pb-24 space-y-4 overflow-y-auto">
+
+    <!-- Complaint Summary -->
+    <div class="bg-[var(--card)] rounded-xl p-4 shadow-sm border border-[var(--border)]">
+      <h2 class="font-semibold mb-2">Issue Summary</h2>
+      <p class="text-sm text-[var(--muted)]">
+        Street light not working near Block C, causing safety issues at night.
+        The issue has been present for 5 days.
+      </p>
+    </div>
+
+    <!-- Category -->
+    <div class="bg-[var(--card)] rounded-xl p-4 shadow-sm border border-[var(--border)]">
+      <h2 class="font-semibold mb-2">Category</h2>
+      <p class="text-sm text-[var(--muted)]">Public Safety</p>
+    </div>
+
+    <!-- Location -->
+    <div class="bg-[var(--card)] rounded-xl p-4 shadow-sm border border-[var(--border)]">
+      <h2 class="font-semibold mb-2">Location</h2>
+      <p class="text-sm text-[var(--muted)]">
+        Block C, Sector 7, Example City
+      </p>
+    </div>
+
+    <!-- Timeline -->
+    <div class="bg-[var(--card)] rounded-xl p-4 shadow-sm border border-[var(--border)]">
+      <h2 class="font-semibold mb-3">Timeline</h2>
+
+      <div class="space-y-3 text-sm text-[var(--muted)]">
+        <div>
+          <p class="font-medium text-black">Jan 5, 2026</p>
+          <p>Complaint Submitted</p>
+        </div>
+
+        <div>
+          <p class="font-medium text-black">Jan 5, 2026</p>
+          <p>Assigned to Officer Anuvob</p>
+        </div>
+
+        <div>
+          <p class="font-medium text-black">Pending Resolution</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Officer Button -->
+    <button onclick="contactOfficer()" 
+      class="w-full bg-[var(--primary)] text-white py-3 rounded-xl shadow-md active:scale-95 transition">
+      Contact Assigned Officer
+    </button>
+
+  </div>
+
+</div>
+
+<script>
+function contactOfficer() {
+  alert("Calling Officer Anuvob...");
+  // Example: window.location.href = "tel:+880123456789";
+}
+</script>
+
+</body>
+</html>
